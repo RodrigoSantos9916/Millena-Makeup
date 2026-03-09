@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <title>Millena Makeup — Maquiagem & Penteados</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor">
+    <div class="cursor-dot" id="cursorDot"></div>
+  </div>
+  <div class="cursor" id="cursorRing">
+    <div class="cursor-ring" id="cursorRingEl"></div>
+  </div>
+
+  <!-- FLOATING PETALS -->
+  <div id="petals"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">Millena <span>Makeup</span></a>
+    <ul class="nav-links">
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a href="#contato" class="nav-cta">Agendar</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#servicos" class="menu-link">Serviços</a>
+    <a href="#galeria" class="menu-link">Galeria</a>
+    <a href="#sobre" class="menu-link">Sobre</a>
+    <a href="#contato" class="menu-link">Contato</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <p class="hero-tag">✦ Atelier de Maquiagem e Penteados em Fortaleza</p>
+      <h1 class="hero-title">
+        Arte que realça<br>
+        <em>sua beleza</em>
+      </h1>
+      <p class="hero-subtitle">
+        Maquiagem e penteados exclusivos para noivas, debutantes e ocasiões especiais.
+      </p>
+      <div class="hero-actions">
+        <a href="#contato" class="btn-primary">Agendar agora</a>
+        <a href="#galeria" class="btn-ghost">
+          Ver trabalhos
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="scroll-hint">
+        <div class="scroll-line"></div>
+        <span class="scroll-text">Role para baixo</span>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-image-wrap">
+        <img class="hero-bg"
+          src="assets/img/imagem1.jpg"
+          alt="Maquiando" />
+        <div class="hero-overlay"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat-item"><div class="stat-number" data-target="12">0</div><div class="stat-label">Anos de experiência</div></div>
+    <div class="stat-item"><div class="stat-number" data-target="2400">0</div><div class="stat-label">Clientes felizes</div></div>
+    <div class="stat-item"><div class="stat-number" data-target="98">0</div><div class="stat-label">% de satisfação</div></div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services section" id="servicos">
+    <div class="services-header">
+      <div>
+        <p class="section-tag">✦ O que oferecemos</p>
+        <h2 class="section-title">Serviços de<br><em style="font-style:italic;color:var(--rose);">alta beleza</em></h2>
+        <div class="deco-line"></div>
+        <p class="section-subtitle">Cada serviço é cuidadosamente pensado para realçar sua beleza natural com técnica e personalidade únicas.</p>
+      </div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-num">01</span>
+        <span class="service-icon">💄</span>
+        <h3 class="service-name">Maquiagem para Noivas</h3>
+        <p class="service-desc">Look deslumbrante que dura do altar à pista de dança. Inclui teste de maquiagem e atendimento personalizado.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">02</span>
+        <span class="service-icon">🌸</span>
+        <h3 class="service-name">Penteados & Updo</h3>
+        <p class="service-desc">Coque, trança, babyliss ou solto com ondas perfeitas. Criamos o penteado ideal para cada tipo de cabelo.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">03</span>
+        <span class="service-icon">✨</span>
+        <h3 class="service-name">Eventos & Festas</h3>
+        <p class="service-desc">Para formaturas, debutante, bodas, aniversários e qualquer ocasião que mereça o melhor de você. Atendimento no local.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">04</span>
+        <span class="service-icon">📸</span>
+        <h3 class="service-name">Ensaios Fotográficos</h3>
+        <p class="service-desc">Maquiagem especializada para fotos, seja para book pessoal, maternidade, gestante ou editorial de moda.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">05</span>
+        <span class="service-icon">🎓</span>
+        <h3 class="service-name">Workshop & Aulas</h3>
+        <p class="service-desc">Aprenda técnicas de automaquiagem com a Millena. Aulas individuais ou em grupo e presenciais</p>
+      </div>
+      <div class="service-card">
+        <span class="service-num">06</span>
+        <span class="service-icon">🎭</span>
+        <h3 class="service-name">Artístico</h3>
+        <p class="service-desc">Do lúdico ao obscuro. O poder da caracterização</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="galeria">
+    <div class="gallery-header">
+      <p class="section-tag">✦ Portfólio</p>
+      <h2 class="section-title">Cada rosto, <em style="font-style:italic;color:var(--rose);">uma obra</em></h2>
+    </div>
+    <div style="overflow:hidden;position:relative;">
+      <div class="gallery-track" id="galleryTrack">
+        <div class="gallery-item">
+          <img src="assets/img/WhatsApp Image 2026-03-08 at 22.12.11 (7).jpeg" alt="Natural & glow"/>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Natural & glow</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/img/WhatsApp Image 2026-03-08 at 22.12.11 (6).jpeg" alt="Maquiagem natural"/>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Natural & glow</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/img/WhatsApp Image 2026-03-08 at 22.12.11 (3).jpeg" alt="Social"/>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Social</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/img/WhatsApp Image 2026-03-08 at 22.12.11 (4).jpeg" alt="Noiva"/>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Noiva</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/img/88ba7b91-267b-4164-8392-169dabd859e9.jpg" alt="Noiva"/>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Noiva</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/img/WhatsApp Image 2026-03-08 at 22.12.11 (8).jpeg" alt="Social"/>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Social</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/img/d4e081b2-f432-47df-af78-bb79d45a4047.jpg" alt="Social"/>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Social</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/img/WhatsApp Image 2026-03-08 at 22.12.11 (1).jpeg" alt="Debutante"/>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Debutante</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/img/WhatsApp Image 2026-03-08 at 22.12.11 (5).jpeg" alt="Penteado"/>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Penteado</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/img/WhatsApp Image 2026-03-08 at 22.12.12.jpeg" alt="Penteado"/>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Penteado</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/img/WhatsApp Image 2026-03-08 at 22.12.11.jpeg" alt="Maquiagem Artística"/>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Maquiagem Artística</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="processo">
+    <p class="section-tag">✦ Como funciona</p>
+    <h2 class="section-title" style="color:var(--white);">Do primeiro contato ao<br><em style="font-style:italic;color:var(--gold);">look perfeito</em></h2>
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3 class="step-title">Consulta inicial</h3>
+        <p class="step-desc">Conversamos sobre o evento, suas preferências e referências.</p>
+        <div class="step-line"></div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3 class="step-title">Teste & aprovação</h3>
+        <p class="step-desc">Realizamos o teste de maquiagem e penteado para garantir que tudo esteja exatamente como você imaginou.</p>
+        <div class="step-line"></div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3 class="step-title">Dia do evento</h3>
+        <p class="step-desc">Chego local e no horário combinado, com todos os produtos e acessórios necessários para sua produção.</p>
+        <div class="step-line"></div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <h3 class="step-title">Você arrasando</h3>
+        <p class="step-desc">Você sai do atelier ou recebe nosso atendimento deslumbrante, pronta para brilhar em cada foto e momento.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="sobre">
+    <div class="about-image">
+      <img src="assets/img/foto-Millena.jpg" alt="Millena maquiadora"/>
+      <div class="about-badge">
+        <span class="about-badge-text">✦ Desde 2012 ✦</span>
+        <span class="about-badge-inner">M</span>
+      </div>
+    </div>
+    <div class="about-content">
+      <p class="section-tag">✦ Sobre mim</p>
+      <h2 class="section-title">Olá, sou<br><em style="font-style:italic;color:var(--rose);">Millena</em></h2>
+      <div class="deco-line"></div>
+      <p>Sou maquiadora e cabeleireira apaixonada por realçar a beleza única de cada mulher. Com mais de 12 anos de experiência, já transformei mais de 2.400 clientes em versões ainda mais lindas de si mesmas.</p>
+      <p>Especializei em maquiagem para noivas e eventos, com formação e cursos internacionais de técnica avançada. Cada cliente recebe atenção exclusiva e um olhar artístico cuidadoso.</p>
+      <p>Minha missão é fazer você se sentir segura, linda e completamente você — apenas realçada. Porque beleza não se cria, se revela.</p>
+      <div class="signature">Millena ✦</div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section class="contact-section" id="contato">
+    <p class="section-tag">✦ Vamos conversar</p>
+    <h2 class="contact-title">Pronta para<br><em>brilhar?</em></h2>
+    <p class="contact-sub">Agende sua consulta gratuita e descubra o look perfeito para o seu momento especial.</p>
+    <a href="https://wa.me/5585998016115?text=Olá%20Millena!%20Gostaria%20de%20agendar%20um%20horário." class="contact-btn" target="_blank">Agendar no WhatsApp</a>
+    <div class="contact-info">
+      <div class="contact-item">
+        <span class="contact-item-icon">📍</span>
+        <span class="contact-item-label">Localização</span>
+        <span class="contact-item-value">Fortaleza, CE</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-item-icon">📱</span>
+        <span class="contact-item-label">WhatsApp</span>
+        <span class="contact-item-value">(85) 99801-6115</span>
+      </div>
+      <div class="contact-item">
+        <span class="contact-item-icon">📸</span>
+        <span class="contact-item-label">Instagram</span>
+        <span class="contact-item-value">@millenamakeup</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Millena <span>Makeup</span></div>
+    <p class="footer-copy">© 2025 Millena Makeup Atelier. Todos os direitos reservados.</p>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
